@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alumnx Assistant</title>
+<link rel="icon" href="/static/icon.svg">
+<link rel="stylesheet" href="/static/chat.css">
+</head>
+<body>
+<div id="app">
+  <aside id="sidebar" aria-label="Your chats">
+    <header class="bar">
+      <h1>Chats</h1>
+      <button id="new-chat" class="icon-button" aria-label="New chat" title="New chat">
+        <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+      </button>
+    </header>
+    <nav id="chat-list"></nav>
+    <footer>
+      <a href="/dashboard">Dashboard</a>
+      <button id="open-memory" class="text-button">What I remember</button>
+    </footer>
+  </aside>
+
+  <main>
+    <header class="bar">
+      <button id="show-chats" class="icon-button" aria-label="Show chats"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <img src="/static/icon.svg" alt="" width="40" height="40">
+      <div>
+        <h2>Alumnx Assistant</h2>
+        <p id="status">online</p>
+      </div>
+    </header>
+    <p id="notice" hidden></p>
+    <section id="messages" aria-live="polite"></section>
+    <form id="composer">
+      <input type="file" id="file" accept=".pdf,.docx" hidden>
+      <button type="button" id="attach" class="icon-button" aria-label="Upload resume, PDF or Word" title="Upload resume (PDF or Word)">
+        <svg viewBox="0 0 24 24"><path d="M20 11.5l-8.2 8.2a5.2 5.2 0 0 1-7.4-7.4l8.6-8.6a3.5 3.5 0 0 1 5 5l-8.6 8.5a1.8 1.8 0 0 1-2.5-2.5l7.7-7.7"/></svg>
+      </button>
+      <textarea id="text" rows="1" maxlength="1500" placeholder="Type a message" aria-label="Type a message"></textarea>
+      <button id="send" class="icon-button" aria-label="Send"><svg viewBox="0 0 24 24"><path d="M4 12l16-8-5 16-3.5-6.5z"/></svg></button>
+    </form>
+  </main>
+</div>
+
+<dialog id="memory">
+  <h2>What I remember</h2>
+  <div id="memory-text"></div>
+  <p class="small">Your resume file is never saved. I keep the skills and roles I read from it, and this chat, so you can come back to it. Emails, links and phone numbers are removed before anything is saved. The dashboard can show a question I couldn't answer, without saying who asked it.</p>
+  <div class="actions">
+    <button id="forget" class="danger">Delete my chats and memory</button>
+    <button id="close-memory">Close</button>
+  </div>
+</dialog>
+<script src="/static/chat.js"></script>
+</body>
+</html>

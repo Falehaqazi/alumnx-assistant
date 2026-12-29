@@ -1,0 +1,8 @@
+[
+  {"who": "Fresher who builds AI agents", "good_jobs": [1, 5, 15, 20, 23, 4], "profile": {"skills": ["Python", "LangGraph", "RAG", "FastAPI", "SQL"], "years_experience": 0.5, "target_roles": ["AI Engineer", "Generative AI Developer"], "city": "Hyderabad", "education": "", "summary": ""}},
+  {"who": "Data analyst, 1 year", "good_jobs": [7, 6], "profile": {"skills": ["SQL", "Excel", "Power BI", "Python", "Pandas"], "years_experience": 1, "target_roles": ["Data Analyst", "Business Analyst"], "city": "Hyderabad", "education": "", "summary": ""}},
+  {"who": "Java developer, 2 years", "good_jobs": [9, 21], "profile": {"skills": ["Java", "Spring Boot", "SQL", "Kafka", "AWS"], "years_experience": 2, "target_roles": ["Java Developer", "Backend Developer"], "city": "Bengaluru", "education": "", "summary": ""}},
+  {"who": "Frontend developer, 2 years", "good_jobs": [8, 21], "profile": {"skills": ["React", "JavaScript", "TypeScript", "HTML and CSS"], "years_experience": 2, "target_roles": ["Frontend Developer"], "city": "Hyderabad", "education": "", "summary": ""}},
+  {"who": "ML engineer, 4 years", "good_jobs": [2, 14, 16, 6, 5, 1, 15, 13], "profile": {"skills": ["Python", "PyTorch", "MLOps", "Docker", "Kubernetes", "AWS", "Computer vision"], "years_experience": 4, "target_roles": ["Machine Learning Engineer", "MLOps Engineer"], "city": "Pune", "education": "", "summary": ""}},
+  {"who": "Digital marketer, fresher", "good_jobs": [18], "profile": {"skills": ["Digital marketing"], "years_experience": 0, "target_roles": ["Digital Marketing Executive"], "city": "Mumbai", "education": "", "summary": ""}}
+]

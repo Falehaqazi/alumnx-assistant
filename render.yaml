@@ -1,0 +1,26 @@
+# Render reads this file and sets up the app and its database, both on the free plan.
+databases:
+  - name: alumnx-assistant-db
+    plan: free
+    region: singapore
+
+services:
+  - type: web
+    name: alumnx-assistant
+    runtime: python
+    plan: free
+    region: singapore
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.7
+      - key: DATABASE_URL
+        fromDatabase:
+          name: alumnx-assistant-db
+          property: connectionString
+      - key: GEMINI_API_KEY
+        sync: false   # Render asks for it. It is never in this file.
+      - key: ALUMNX_MCP_URL
+        sync: false

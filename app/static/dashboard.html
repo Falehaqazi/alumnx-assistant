@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alumnx Assistant dashboard</title>
+<link rel="icon" href="/static/icon.svg">
+<link rel="stylesheet" href="/static/dashboard.css">
+</head>
+<body>
+<header>
+  <div><h1>Alumnx Assistant dashboard</h1><p id="updated"></p></div>
+  <nav><button id="refresh">Refresh</button><a href="/">Open chat</a></nav>
+</header>
+<main>
+  <section id="totals" aria-label="Totals"></section>
+
+  <section class="card">
+    <h2>What people ask about</h2>
+    <p class="note">Every reply, by type of question</p>
+    <div id="types"></div>
+  </section>
+
+  <section class="card">
+    <h2>How people feel</h2>
+    <p class="note" id="agreement"></p>
+    <div class="two">
+      <div><h3><span class="tag human">Human provided</span></h3><p class="note">Answers rated with the buttons</p><div id="human"></div></div>
+      <div><h3><span class="tag ai">AI evaluated</span></h3><p class="note">Mood judged once per conversation</p><div id="ai"></div></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Cost per day</h2>
+    <p class="note" id="price"></p>
+    <div id="days"></div>
+  </section>
+
+  <section class="card">
+    <h2>Tokens and cost by step</h2>
+    <p class="note">Where the tokens go inside the agent</p>
+    <div class="scroll"><table id="stages"></table></div>
+  </section>
+
+  <section class="card wide">
+    <h2>Conversations</h2>
+    <p class="note">Press a row to see each question. Message text is not shown here, to protect people's privacy.</p>
+    <div class="scroll"><table id="conversations"></table></div>
+  </section>
+
+  <section class="card wide">
+    <h2>Questions I couldn't answer</h2>
+    <p class="note">Add these answers to the Knowledge Base and the assistant will know them next time.</p>
+    <div class="scroll"><table id="unanswered"></table></div>
+  </section>
+</main>
+<div id="tip" role="status" hidden></div>
+<script src="/static/dashboard.js"></script>
+</body>
+</html>
